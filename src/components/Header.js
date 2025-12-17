@@ -5,9 +5,7 @@ import { LOGOIMAGE } from "../utils/constants";
 const Header = () => {
   const [buttonName, setButtonName] = useState("Login");
 
-  useEffect(() => {
-    console.log("useEffect is called");
-  }, []);
+  useEffect(() => {}, []);
   return (
     <div className="header">
       <div className="logo-container">
