@@ -1,0 +1,4 @@
+JSX is not HTML inside JS, it is HTML-like syntax
+Attributes to JSX are camelCase
+Explore various Attributes of JSX - Homework
+cross site scripting

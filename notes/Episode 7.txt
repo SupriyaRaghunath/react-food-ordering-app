@@ -1,0 +1,36 @@
+Use effect hook
+
+useEffect(()=>{},[depArray]) -> 
+called everytime the component is rendered(if no dep array),
+dependencyArray changes the behaviour of this
+if empty dep array, it is called just once, only onMount of the component, initial render, 
+wont be called again even on rerenders
+only on change of depArray if there is depArray
+
+Never use useState outside of the component
+Never use useState inside a condition, loops, functions
+
+
+
+create routing configuration
+use createBrowserRouter
+RouterProvider provides the component to the app
+
+react-router-dom gives us an access to a hook, useRouteError
+
+outlet is used to place children routes
+errorelement to createBrowserRouter for error handling
+useRouteError too
+
+dont use anchor tag to navigate to new page because it reloads the whole page
+super power given by react-router-dom that is Link compponent
+
+Link component works exactly the same as anchor tag, only difference is instead of href -> to
+That is why react applications are called single page applications
+Link is a wrapper over anchor tag
+
+Two types of routing 
+1. Client side routing -> going to new pages on the browser is client side routing.
+2. Server side routing -> every reload sends network call.
+
+useParams hook extract params
